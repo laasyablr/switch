@@ -28,7 +28,7 @@ hot-reload while developing: `just run` (switch-core on `:8000`) and
 `just down`, or `just reset` to also wipe the volumes.
 
 If you only want to see Switch running rather than develop against it, the
-standalone stack in the [README](README.md#getting-started) is a shorter path.
+standalone stack in the [README](README.md#get-started) is a shorter path.
 
 See [`docs/old/LOCAL_DEVELOPMENT.md`](docs/old/LOCAL_DEVELOPMENT.md) for the
 fuller account of this setup — what each port serves, and how to point
